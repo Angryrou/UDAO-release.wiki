@@ -1,18 +1,4 @@
 ## Optimization
-* [Multi-Objective Optimization Problem](#multi-objective-optimization-problem)
-* [Quick Start](#quick-start)
-* [Overview of the package](#overview-of-the-package)
-* [How to run MOO](#how-to-run-moo)
-    * [Problem setup](#problem-setup)
-    * [Run MOO](#run-moo)
-* [APIs in the package](#apis-in-the-package)
-* [MOO Algorithms](#moo-algorithms)
-* [Examples](#examples)
-  * [Heuristic Closed Form - 2D](#heuristic-closed-form---2d)
-  * [Gaussian Process Regressor - 2D](#gaussian-process-regressor---2d)
-  * [Neural Network - 2D](#neural-network---2d)
-  * [Heuristic Closed Form - 3D](#heuristic-closed-form---3d)
-* [Features in the next release](#features-in-the-next-release)
 
 ## Quick Start
 
