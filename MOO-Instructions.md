@@ -1,5 +1,3 @@
-## Optimization
-
 ## Quick Start
 
 ### Installation
